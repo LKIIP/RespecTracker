@@ -1,0 +1,7 @@
+package-as: RespecTracker
+enable-nolib-creation: no
+
+ignore:
+  - README.md
+  - .gitignore
+  - .github
