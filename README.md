@@ -1,12 +1,12 @@
 # RespecTracker (WoW: Forever)
 
-A lightweight World of Warcraft: Forever addon (`Interface: 16001`) that tracks your **Class Talent** (Dual Spec shared cost) and **Legacy Tree** respec dates, costs, and rolling **7-day cost decay timers** directly inside both talent panels.
+A lightweight World of Warcraft: Forever addon that tracks your **Class Talent** (Dual Spec shared cost) and **Legacy Tree** respec dates, costs, and rolling **7-day cost decay timers** directly inside both talent panels.
 
 ## Features
 
 - **Embedded Decay Timers:** Displays a compact decay countdown directly next to the Search bar on both:
-  - **Class Talents** (`PlayerSpellsFrame.TalentsFrame`) — shared cost & timer across Dual Spec.
-  - **Legacy Tree** (`LegacySystemFrame.TreePage`) — separate cost & timer, only visible on the Talent Tree tab.
+  - **Class Talents** — shared cost & timer across Dual Spec.
+  - **Legacy Tree** — separate cost & timer, only visible on the Talent Tree tab.
 - **Detailed Hover Tooltip:** Hover either timer to view:
   - Last respec date & time (including active spec for Class Talents)
   - Last paid cost & estimated next respec cost
