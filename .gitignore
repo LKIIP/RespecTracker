@@ -2,10 +2,6 @@
 Thumbs.db
 *.zip
 .release/
-logo.jpg
-*.jpg
-*.jpeg
-*.png
 *.psd
 .vscode/
 .idea/
