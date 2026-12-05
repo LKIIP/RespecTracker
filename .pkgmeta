@@ -5,3 +5,4 @@ ignore:
   - README.md
   - .gitignore
   - .github
+  - logo.jpg
