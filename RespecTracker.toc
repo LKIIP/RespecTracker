@@ -1,7 +1,7 @@
 ## Interface: 16001
 ## Title: RespecTracker
 ## Notes: Tracks Class Talent (Dual Spec) & Legacy Tree respec dates, costs, and 7-day decay timers in WoW: Forever.
-## Author: Antigravity
+## Author: LKIIP
 ## Version: @project-version@
 ## SavedVariables: RespecTrackerDB
 ## X-Curse-Project-ID: 1853827
